@@ -1,0 +1,42 @@
+{
+  "title": "prelit_01A_alf",
+  "date": "4/02/26",
+  "description": {},
+  "license": {
+    "es": "Esta obra está bajo una licencia de Creative Commons <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0\">BY-NC-SA<\/a>"
+  },
+  "meta_langs": [
+    "es"
+  ],
+  "mainFile": "prelit_07a_alf.jclic",
+  "cover": "project-cover.jpg",
+  "thumbnail": "project-thumb.jpg",
+  "activities": 15,
+  "mediaFiles": 18,
+  "totalSize": 503728,
+  "files": [
+    "41.png",
+    "ardilla-resized.jpg",
+    "ardilla.mp3",
+    "armadillo-resized.jpg",
+    "armadillo.mp3",
+    "conejo-resized.jpg",
+    "conejo.mp3",
+    "coyote-resized.jpg",
+    "coyote.mp3",
+    "favicon.ico",
+    "icon-192.png",
+    "icon-72.png",
+    "imsmanifest.xml",
+    "index.html",
+    "mapache-resized.jpg",
+    "mapache.mp3",
+    "prelit_07a_alf.jclic",
+    "prelit_07a_alf.jclic.js",
+    "project-cover.jpg",
+    "project-thumb.jpg",
+    "project.json",
+    "tuza-resized.jpg",
+    "tuza.mp3"
+  ]
+}
